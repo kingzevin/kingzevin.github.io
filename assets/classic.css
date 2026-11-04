@@ -140,8 +140,8 @@ body.theme-classic {
 .theme-classic .profile-bio { grid-column: 1; margin-top: 28px; }
 .theme-classic .profile-bio p { line-height: 1.8; font-size: 15px; }
 .theme-classic .profile-bio p:last-child { margin-bottom: 0; }
-.theme-classic .profile-actions { grid-column: 1 / -1; margin-top: 21px; }
-.theme-classic .profile-links { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 22px; }
+.theme-classic .portrait-actions { margin-top: 12px; }
+.theme-classic .profile-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 9px 16px; }
 .theme-classic .profile-links a { font-size: 13px; font-weight: 500; text-decoration: none; }
 .theme-classic .profile-links a:hover { text-decoration: underline; }
 
@@ -231,6 +231,8 @@ body.theme-classic {
   .theme-classic .about-section { padding-top: 45px; padding-bottom: 34px; }
   .theme-classic .profile-intro { grid-template-columns: minmax(0, 1fr) 116px; column-gap: 25px; }
   .theme-classic .portrait-frame { grid-row: 1; }
+  .theme-classic .portrait-actions .profile-links { flex-direction: column; gap: 4px; }
+  .theme-classic .portrait-actions .profile-links a { font-size: 11px; padding-block: 3px; }
   .theme-classic .portrait-placeholder, .theme-classic .portrait-frame img { width: 116px; height: 135px; }
   .theme-classic .portrait-placeholder span { font-size: 40px; }
   .theme-classic .portrait-placeholder small { font-size: 8px; }
