@@ -3,6 +3,7 @@
   'use strict';
   document.querySelectorAll('.publication-browser').forEach(browser => {
     const papers = [...browser.querySelectorAll('.publication')];
+    const groups = [...browser.querySelectorAll('.publication-group')];
     const controls = browser.querySelector('.publication-tools');
     const buttons = [...browser.querySelectorAll('[data-filter]')];
     const input = browser.querySelector('input[type="search"]');
@@ -18,7 +19,8 @@
         paper.hidden = !match;
         if (match) visible++;
       });
-      count.textContent = `${visible} of ${papers.length} selected publications`;
+      groups.forEach(group => { group.hidden = !group.querySelector('.publication:not([hidden])'); });
+      count.textContent = `${visible} of ${papers.length} publications`;
       empty.hidden = visible !== 0;
       buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === active)));
     }

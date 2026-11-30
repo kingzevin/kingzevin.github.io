@@ -192,7 +192,7 @@ body.theme-classic {
   font: inherit;
   font-size: 12px;
 }
-.theme-classic .publication-count { margin-bottom: 3px; color: var(--muted); font-size: 12px; }
+.theme-classic .publication-count { margin-bottom: 16px; color: var(--muted); font-size: 12px; }
 .theme-classic .publication-list { display: block; }
 .theme-classic .publication { padding: 24px 0 25px; border: 0; border-bottom: 1px solid var(--border); background: transparent; border-radius: 0; box-shadow: none; }
 .theme-classic .publication:last-child { border-bottom: 0; }
